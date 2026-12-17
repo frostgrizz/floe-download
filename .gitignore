@@ -1,0 +1,15 @@
+# Local build outputs and temporary files
+bin/
+obj/
+*.pdb
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local secrets/configuration
+.env
+.env.*
+!.env.example
+secrets/

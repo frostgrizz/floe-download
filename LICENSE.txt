@@ -1,0 +1,27 @@
+FLOE — FREEWARE USE TERMS
+
+Copyright (c) 2026 Gilbert Evan Arkananta. All rights reserved.
+
+Floe is provided free of charge for personal use. You may download, install,
+and use an unmodified official release of Floe without paying a license fee.
+
+You may not:
+- sell Floe or charge others for access to the official application;
+- rebrand Floe, remove its attribution, or claim that you created it;
+- present Floe or its original branding as your own work.
+
+Please share the official project or release URL instead of redistributing
+installation files from unofficial sources.
+
+This notice applies to the Floe application and its original branding as
+published by Gilbert Evan Arkananta. It is not an open-source license and
+does not grant rights to the private source code, trademarks, or other
+materials unless the copyright holder separately gives permission.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, TO THE EXTENT PERMITTED BY APPLICABLE LAW. THE AUTHOR IS NOT LIABLE
+FOR CLAIMS OR DAMAGES ARISING FROM USE OF THE SOFTWARE, TO THE EXTENT
+PERMITTED BY APPLICABLE LAW.
+
+For questions about these terms, contact the creator through the official
+website: https://floe.web.id/
